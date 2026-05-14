@@ -5,4 +5,5 @@ mtcars
 max(mtcars$disp)
 min(mtcars$mpg)
 hist(mtcars$mpg)
-boxplot(mtcarrs$mpg)
+boxplot(mtcars$mpg)
+plot(mtcars$mpg)
